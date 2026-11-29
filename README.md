@@ -1,10 +1,5 @@
-# noshow-triage-mlops
+# predictive_outreach_optimizer(noshow-triage-mlops)
 
-## Recommendation
-
-> Paste the paragraph from `reports/recommendation.md` here after running `python src/train.py`. It is generated from the held-out test result and the charter criteria, so it contains real numbers and a deploy / do-not-deploy verdict. Edit the wording for a head of department, but do not change the verdict unless the charter criteria say so.
-
-Final model run ID: see `mlflow_run_id` in `models/model.json` (also printed at the end of training and tagged `final_model=true` in MLflow; registered as `noshow-triage-model`, alias `final`).
 
 ## Problem
 
