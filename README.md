@@ -94,8 +94,8 @@ An AI assistant (Claude) was used to scaffold the code, tests and documentation 
 
 # Running commands
 
-mlflow ui --backend-store-uri sqlite:///mlflow.db
-uvicorn app.api:app
-http://127.0.0.1:8000/docs
-streamlit run app/ui.py
-docker compose up --build
+- mlflow ui --backend-store-uri sqlite:///mlflow.db
+- uvicorn app.api:app
+- http://127.0.0.1:8000/docs
+- streamlit run app/ui.py
+- docker compose up --build
